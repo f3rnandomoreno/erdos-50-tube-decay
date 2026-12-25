@@ -1,0 +1,50 @@
+## 2026-12-23 20:38:35 · Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release) · Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+## mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+## lake build (nice 15)
+⚠ [18250/18252] Built RecurrenceBound (247s)
+⚠ [18251/18252] Ran RecurrenceBound:irArts
+Build completed successfully (18252 jobs).
+      262,05 real        14,24 user        40,62 sys
+          2734047232  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              594385  page reclaims
+             1035737  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+              160759  voluntary context switches
+             1285877  involuntary context switches
+         70676509059  instructions retired
+         37679309789  cycles elapsed
+           328054624  peak memory footprint
+## lake build exit code: 0 (re-run of the cached build at 20:50:09, same sources)
+## lake env lean Auditoria.lean
+'Erdos50Rec.half_floor_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos50Rec.case_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos50Rec.case_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos50Rec.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos50Rec.rec_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos50Rec.case_b : ∀ (β C₁ N K : ℝ), K ≤ N / 2 → 6 * β + 12 * C₁ ≤ N → N / 3 ≤ N - C₁ - β - K - C₁
+Erdos50Rec.case_c : ∀ (β C₁ N K : ℝ),
+  0 ≤ β → 0 ≤ C₁ → 64 * (β + 2 * C₁) + 11 ≤ N → (N - 1) / 2 ≤ K → 2 / K * (β + N / 32 + 2 * C₁) ≤ 1 / 4
+Erdos50Rec.recurrence : ∀ (β N PN Pa Pb Pc PK : ℝ),
+  0 ≤ β →
+    0 < N →
+      PN ≤ Pa + Pb + Pc →
+        Pa ≤ (β + 1 / 2) / (N / 32) →
+          Pb ≤ (β + 1 / 2) / (N / 3) → Pc ≤ PK * (1 / 4) → PN ≤ 35 * (β + 1 / 2) / N + PK / 4
+Erdos50Rec.rec_bound : ∀ (a D : ℝ) (N₁ : ℕ) (P : ℕ → ℝ),
+  0 < a →
+    12 ≤ N₁ →
+      80 ≤ D →
+        ↑N₁ ≤ D * a →
+          (∀ (N : ℕ), P N ≤ 1) →
+            (∀ (N : ℕ), N₁ ≤ N → P N ≤ 35 * a / ↑N + P (N / 2) / 4) → ∀ (N : ℕ), 1 ≤ N → P N ≤ D * a / ↑N
+## exit code: 0
+## grep sorry/admit/axiom/native_decide/implemented_by/extern
+(none)

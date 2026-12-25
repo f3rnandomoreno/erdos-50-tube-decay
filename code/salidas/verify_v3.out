@@ -1,0 +1,16 @@
+[OK] C1 cola: max_k log E exp(e^k R_k/2) = 0.3652 <= 2(e-1) = 3.4366
+[OK] C2 parada opcional (*): 2^15 configuraciones exactas, max P/cota = 0.438, violaciones = 0
+[OK] C3 volteo de bit: 208 casos exactos (cortes 7, 13, 23; 2 betas; 4 ventanas), discrepancias = 0
+[OK] C4a Mertens bilateral: max |M(y) - log y| = 1.3324 <= C_1 = 2.0 para y <= 8886109
+[OK] C4b ventana: max (K/2) sum 1/(q-1) - l = -0.2490 <= 2 C_1 = 4.0
+[OK] C5 induccion: C_1 = 2.0, D_0 = 602, N_1 <= D_0 a; peor caso hasta N=10^6: max P*(N) N/(D_0 a) = 0.8870 <= 1
+C6 evidencia (Monte Carlo, primos reales hasta e^16, 200000 trayectorias): N P(B_N(beta))/(beta+1/2)
+     N   beta=1.0   beta=2.0   beta=4.0 
+     4       0.954      1.104      0.889
+     6       0.967      1.090      1.068
+     8       0.926      1.078      1.141
+    10       0.913      1.061      1.150
+    12       0.899      1.050      1.139
+    14       0.892      1.042      1.145
+    16       0.887      1.035      1.145
+TODO OK
